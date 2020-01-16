@@ -23,4 +23,11 @@ lets create few rows and columns
 
 [Music bot paper](https://www.researchgate.net/publication/2360339_Music_Playing_Robot)
 
+![jsd](file:///C:/Users/lenovo/Desktop/music.jfif)
+
+Theree are few lines we need to write about
+
+***
+the product or project
+
 
